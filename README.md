@@ -4,7 +4,7 @@ Diese Dotfiles werden über ein Bare Git Repository verwaltet. Das bedeutet, die
 Setup auf einem neuen Rechner
 
 1. Alias temporär definieren: `alias dot='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'`
-2. Repo klonen: `git clone --bare  $HOME/.dotfiles`
+2. Repo klonen: `ggit clone --bare https://github.com/paulnaber/dotfiles.git $HOME/.dotfiles`
 3. Konfiguration setzen: `dot config --local status.showUntrackedFiles no`
 4. Checkout (Achtung: evtl. vorhandene Dateien sichern): `dot checkout`
 
