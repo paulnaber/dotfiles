@@ -1,3 +1,4 @@
+# hello
 # Path to your oh-my-zsh installation.
 export ZSH="/Users/paulnaber/.oh-my-zsh"
 ZSH_THEME="robbyrussell" # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
@@ -32,8 +33,8 @@ function ws() {
 }
 
 # map code to cursor
-alias code="cursor"
-alias c="cursor"
+# alias code="cursor"
+# alias c="cursor"
 
 # nvim
 alias vim="nvim"
@@ -74,3 +75,9 @@ if [ -f '/Users/paulnaber/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/U
 
 # The next line enables shell command completion for gcloud.
 if [ -f '/Users/paulnaber/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/paulnaber/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
+
+. "$HOME/.local/bin/env"
+
+
+# Load Angular CLI autocompletion.
+source <(ng completion script)
