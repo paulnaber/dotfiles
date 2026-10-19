@@ -12,3 +12,5 @@ macos-icon=xray
 window-width = 220
 window-height = 55
 auto-update-channel = tip
+
+link-file-command = code --goto $FILE:$LINE

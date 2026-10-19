@@ -46,9 +46,9 @@
     "editor.cursorStyle": "line-thin",
     // "editor.foldingImportsByDefault": true
     "editor.formatOnSave": true,
-    "editor.codeActionsOnSave": {
-        "source.organizeImports": "always"
-    }, // always best
+    // "editor.codeActionsOnSave": {
+    //     "source.organizeImports": "always"
+    // }, // always best
     // "workbench.colorTheme": "Catppuccin Mocha", // good light theme
     // "workbench.colorTheme": "Catppuccin Latte", // good dark theme
     "workbench.settings.editor": "json", // opens in json by default
@@ -231,7 +231,7 @@
 
     // ai settings
     "github.copilot.enable": {
-        "*": true,
+        "*": false,
         "plaintext": true,
         "markdown": false,
         "scminput": false,
@@ -585,7 +585,6 @@
     ],
     "excalidraw.theme": "auto",
     "sonarlint.automaticAnalysis": false,
-    "chat.viewSessions.orientation": "stacked",
     "chat.tools.urls.autoApprove": {
         "https://nx.dev": {
             "approveRequest": false,
@@ -612,5 +611,7 @@
     "git.replaceTagsWhenPull": true,
     "js/ts.tsserver.maxMemory": 5000,
     "workbench.activityBar.location": "top",
-    "chat.titleBar.openInAgentsWindow.enabled": false
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.titleBar.signIn.enabled": false,
+    "chat.viewSessions.orientation": "stacked"
 }

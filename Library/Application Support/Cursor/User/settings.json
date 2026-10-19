@@ -46,15 +46,15 @@
     "editor.cursorStyle": "line-thin",
     // "editor.foldingImportsByDefault": true
     "editor.formatOnSave": true,
-    "editor.codeActionsOnSave": {
-        "source.organizeImports": "always"
-    }, // always best
+    // "editor.codeActionsOnSave": {
+    //     "source.organizeImports": "always"
+    // }, // always best
     // "workbench.colorTheme": "Catppuccin Mocha", // good light theme
     // "workbench.colorTheme": "Catppuccin Latte", // good dark theme
     "workbench.settings.editor": "json", // opens in json by default
     "workbench.colorTheme": "Monokai Pro Light",
     "workbench.preferredDarkColorTheme": "Monokai Pro (Filter Spectrum)",
-    "workbench.preferredHighContrastLightColorTheme": "Default Light+",
+    "workbench.preferredHighContrastLightColorTheme": "Light+",
     "workbench.preferredLightColorTheme": "Monokai Pro Light",
     "workbench.preferredHighContrastColorTheme": "Monokai Pro (Filter Spectrum)",
     "workbench.iconTheme": "material-icon-theme",
@@ -610,5 +610,8 @@
     "diffEditor.experimental.showMoves": true,
     "jdk.telemetry.enabled": false,
     "git.replaceTagsWhenPull": true,
-    "js/ts.tsserver.maxMemory": 5000
+    "js/ts.tsserver.maxMemory": 5000,
+    "workbench.activityBar.location": "top",
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "editor.inlayHints.enabled": "off"
 }
