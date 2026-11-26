@@ -610,8 +610,8 @@
     "jdk.telemetry.enabled": false,
     "git.replaceTagsWhenPull": true,
     "js/ts.tsserver.maxMemory": 5000,
-    "workbench.activityBar.location": "top",
     "chat.titleBar.openInAgentsWindow.enabled": false,
     "chat.titleBar.signIn.enabled": false,
-    "chat.viewSessions.orientation": "stacked"
+    "chat.viewSessions.orientation": "stacked",
+    "workbench.activityBar.location": "top"
 }

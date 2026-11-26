@@ -2,7 +2,7 @@
 # Path to your oh-my-zsh installation.
 export ZSH="/Users/paulnaber/.oh-my-zsh"
 ZSH_THEME="robbyrussell" # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
-plugins=(git zsh-autosuggestions z)
+plugins=(git zsh-autosuggestions z docker docker-compose)
 source $ZSH/oh-my-zsh.sh
 
 # set java home
@@ -37,10 +37,10 @@ function ws() {
 # alias c="cursor"
 
 # nvim
-alias vim="nvim"
-alias vi="nvim"
-alias oldvim="vim"
-alias v="nvim"
+# alias vim="nvim"
+# alias vi="nvim"
+# alias oldvim="vim"
+# alias v="nvim"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
@@ -52,11 +52,6 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # dotfiles
 alias dot='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
-
-# spotlight
-alias fix-spotlight="find . -path '*node_modules/*' -prune -o -type d -name 'node_modules' -exec touch '{}/.metadata_never_index' \;"
-alias fix-spotlight-globally="find ~ -type d -path './.*' -prune -o -path './Pictures*' -prune -o -path './Library*' -prune -o -path '*node_modules/*' -prune -o -type d -name 'node_modules' -exec touch '{}/.metadata_never_index' \; -print"
-
 
 # paths
 export PATH=$PATH:$HOME/go/bin

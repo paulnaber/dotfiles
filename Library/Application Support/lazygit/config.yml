@@ -6,5 +6,7 @@ git:
       command: diff-so-fancy  | sed -r 's/^([+-])//'
       # colorArg: always
       # pager: delta --dark --paging=never
+  log:
+    showGraph: always
 os:
   editorpreset: 'nvim'

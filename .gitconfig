@@ -1,8 +1,8 @@
 [alias]
 [core]
 	autocrlf = input
-	; pager = delta	
-	pager = diff-so-fancy | sed -r 's/^([+-])//'
+	pager = delta
+	# pager = diff-so-fancy | sed -r 's/^([+-])//'
 	excludesfile = /Users/paulnaber/.gitignore_global
 
 [interactive]
@@ -12,7 +12,13 @@
     navigate = true    # use n and N to move between diff sections
 
 [merge]
-    conflictstyle = diff3
+    # conflictstyle = diff3
+	conflictStyle = zdiff3
+
+[pager]
+    diff = delta --tui
+    show = delta --tui
+    log = delta --tui
 
 [diff]
     colorMoved = default
@@ -33,12 +39,7 @@
 
 [diff-so-fancy]
 	stripLeadingSymbols = true
-[difftool "sourcetree"]
-	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
-	path = 
-[mergetool "sourcetree"]
-	cmd = /Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
-	trustExitCode = true
+
 [commit]
 	template = /Users/paulnaber/.stCommitMsg
 
