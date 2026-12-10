@@ -1,0 +1,22 @@
+gui:
+  timeFormat: "02 Jan 2006"
+  theme:
+    authorColors: # define username color in git log
+      "Paul Naber": "#ff0"
+      "*": "#aaa" # everyone else
+
+git:
+  diffRenderers: # define multiple diff pagers and switch with `|` (pipe)
+    - command: >-
+        delta --paging=never --line-numbers --hyperlinks
+        --hyperlinks-file-link-format="lazygit-edit://{path}:{line}" --syntax-theme GitHub
+    - type: extDiff
+      command: difft --color=always --context={{diffContext}}
+
+  commitPrefix: # add automatic commit prefixes from branch name
+    - pattern: "\\w+\\/([A-Z]+-\\d+)\\b.*"
+      replace: "$1: "
+
+services: # open merge requests directly from lazygit
+  "gitlab.hornetsecurity.com": "gitlab:gitlab.hornetsecurity.com"
+  "gitlabdev.internal.hornetsecurity.com": "gitlab:gitlabdev.internal.hornetsecurity.com"

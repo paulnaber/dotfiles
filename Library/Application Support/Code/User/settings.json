@@ -613,5 +613,6 @@
     "chat.titleBar.openInAgentsWindow.enabled": false,
     "chat.titleBar.signIn.enabled": false,
     "chat.viewSessions.orientation": "stacked",
-    "workbench.activityBar.location": "top"
+    "workbench.activityBar.location": "top",
+    "window.title": "${rootName}"
 }

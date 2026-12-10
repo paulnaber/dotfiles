@@ -21,6 +21,8 @@
     log = delta --tui
 
 [diff]
+	algorithm = histogram
+    mnemonicPrefix = true         
     colorMoved = default
 
 [user]
@@ -32,6 +34,16 @@
 
 [pull]
 	rebase = true
+
+[rebase]
+    autoStash = true               # Stash local changes before rebasing and reapply afterward.
+    updateRefs = true
+
+[branch]
+    sort = -committerdate         # Most recently committed first.
+
+[tag]
+    sort = version:refname        # Sort names as versions.
 
 [push]
 	default = simple
